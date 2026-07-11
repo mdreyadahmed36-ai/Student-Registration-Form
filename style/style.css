@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Open Sans", sans-serif;
+  outline: none;
+}
+input{
+    padding:5px;
+}
+section {
+  background-color: rgb(210, 238, 255);
+}
+.student_reg_box_parent {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 1000px;
+  height: 100%;
+  padding: 20px 0;
+}
+section h1{
+    color:rgb(38, 38, 38);
+}
+.student_reg_box {
+  box-shadow: 0 0 10px rgb(188, 187, 187);
+  padding: 20px;
+  background-color: white;
+  margin-top: 20px;
+  border-radius: 15px;
+}
+form > input {
+  margin-bottom: 8px;
+}
+form section {
+  margin-bottom: 8px;
+}
+.skills {
+  margin: 8px 0px;
+}
+.country,
+.city,
+textarea,
+.terms_condection {
+  margin-bottom: 8px;
+}
+button{
+    font-size: 16px;
+    border: none;
+    background-color: cornflowerblue;
+    color: white;
+    font-weight: bold;
+    padding: 5px;
+    border-radius: 10px;
+}
+select{
+    padding:3px 15px 3px 8px;
+}
